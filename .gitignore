@@ -1,0 +1,27 @@
+# No analysis data or fitted objects belong in this repository.
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.coverage
+.pytest_cache/
+.env*
+*.csv
+*.tsv
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.pt
+*.wav
+*.mp3
+*.flac
+*.cha
+*.xlsx
+*.zip
+data/
+outputs/
+cache/
